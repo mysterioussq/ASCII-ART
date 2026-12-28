@@ -9,7 +9,7 @@
 ![pygame](https://img.shields.io/badge/pygame-rendering-2E8B57)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
-**Created by [mysteriousq](#credits)**
+**Created by [Siegfried Samá](#credits)**
 
 </div>
 
@@ -236,13 +236,9 @@ This usually means the app hit an error while loading. Read the message printed 
 
 ## Credits
 
-**Created and developed by [mysteriousq](#credits).**
+**Created and developed by [Siegfried Samá](#credits).**
 
-This edition adds the per-character animation system, wave and ripple effects, shimmer and sparkle lighting, depth layers with parallax, floating particles, bloom and vignette, the seamless loop, adaptive performance, live controls and the overall visual design of Crimson Gaze.
-
-### Acknowledgements
-
-The original idea of a video-to-ASCII player in Python comes from **@ogurchick.dev**, whose base player this project grew out of.
+Siegfried Samá designed and built Crimson Gaze, including the per-character animation system, wave and ripple effects, shimmer and sparkle lighting, depth layers with parallax, floating particles, bloom and vignette, the seamless loop, adaptive performance, live controls and the overall visual design.
 
 Built with [OpenCV](https://opencv.org/), [NumPy](https://numpy.org/) and [pygame](https://www.pygame.org/).
 
@@ -250,6 +246,6 @@ Built with [OpenCV](https://opencv.org/), [NumPy](https://numpy.org/) and [pygam
 
 <div align="center">
 
-**Crimson Gaze** · made of code by **mysteriousq** 👁️
+**Crimson Gaze** · made of code by **Siegfried Samá** 👁️
 
 </div>
