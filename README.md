@@ -102,8 +102,8 @@ Each character is drawn at its own pixel position every frame. That is what lets
 ### 1. Get the project
 
 ```bash
-git clone https://github.com/<your-username>/crimson-gaze.git
-cd crimson-gaze
+git clone https://github.com/mysterioussq/ASCII-ART.git
+cd ASCII-ART
 ```
 
 Or download the repository as a ZIP and extract it.
